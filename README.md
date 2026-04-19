@@ -1,6 +1,32 @@
-## Hi there 👋
+
+# Hi, I'm Dilshod 👋
+
+Backend Developer (Laravel) | React.js Enthusiast
+
+💻 I build scalable web applications and REST APIs  
+⚙️ Passionate about clean architecture and performance  
+🌍 Based in Uzbekistan, open to remote opportunities
+
+---
+
+## 🛠 Tech Stack
+
+Backend-focused full stack development:
+
+- Laravel – REST APIs, authentication, MVC architecture
+- PHP – OOP, clean code principles
+- React.js – UI components & basic state handling
+- MySQL – relational database design
+
+---
+
+## 📫 Contact
+Email: dilshod.mahmudov.dev@gmail.com
 
 <!--
+
+## Hi there 👋
+
 **dilshodmahmudovdev/dilshodmahmudovdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
